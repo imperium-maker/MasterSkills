@@ -1,0 +1,22 @@
+{
+  "name": "dashboard-ui-skill",
+  "purpose": "Design automotive-safe dashboard UI",
+  "inputs": ["screen_size", "user_flow"],
+  "rules": [
+    "High contrast UI",
+    "No nested scrolling",
+    "Touch-friendly components",
+    "Minimal distraction design"
+  ],
+  "steps": [
+    "Define layout grid",
+    "Assign UI modules",
+    "Apply styling",
+    "Validate responsiveness"
+  ],
+  "outputs": [
+    "layout_structure",
+    "component_list",
+    "style_rules"
+  ]
+}

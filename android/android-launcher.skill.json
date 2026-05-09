@@ -1,0 +1,25 @@
+{
+  "name": "android-launcher-skill",
+  "purpose": "Develop and maintain Android launcher functionality",
+  "inputs": ["project_code", "manifest", "launcher_requirements"],
+  "rules": [
+    "Do not break existing working functionality",
+    "Validate all intent filters",
+    "Ensure compatibility with Android Auto restrictions",
+    "Preserve event bindings"
+  ],
+  "steps": [
+    "Analyze project structure",
+    "Identify launcher entry points",
+    "Validate AndroidManifest.xml",
+    "Verify permissions",
+    "Implement or fix launcher logic",
+    "Test navigation and UI rendering"
+  ],
+  "outputs": [
+    "updated_code",
+    "issues_found",
+    "missing_components",
+    "test_instructions"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "cost-failsafe",
+  "purpose": "Prevent API overuse and cost overruns",
+  "inputs": ["estimated_cost", "limit"],
+  "rules": [
+    "If cost exceeds limit, STOP execution",
+    "No API calls after threshold",
+    "Return blocked status"
+  ],
+  "steps": [
+    "Estimate request cost",
+    "Compare to limit",
+    "Allow or block execution"
+  ],
+  "outputs": [
+    "status",
+    "remaining_budget",
+    "reason"
+  ]
+}
